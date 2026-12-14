@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0027-remove-element](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0042-trapping-rain-water) |
+| [0075-sort-colors](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0075-sort-colors) |
 | [0283-move-zeroes](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0283-move-zeroes) |
 | [1768-merge-strings-alternately](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/1768-merge-strings-alternately) |
 ## String
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0053-maximum-subarray) |
+| [0075-sort-colors](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0198-house-robber) |
@@ -259,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0217-contains-duplicate) |
 ## Counting
@@ -273,4 +276,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0042-trapping-rain-water) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
