@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0912-sort-an-array](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0912-sort-an-array) |
 ## Shortest Path
 |  |
 | ------- |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0416-partition-equal-subset-sum) |
 | [0733-flood-fill](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0733-flood-fill) |
 | [0746-min-cost-climbing-stairs](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0746-min-cost-climbing-stairs) |
+| [0912-sort-an-array](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0912-sort-an-array) |
 | [0997-find-the-town-judge](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0997-find-the-town-judge) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3693-climbing-stairs-ii](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/3693-climbing-stairs-ii) |
@@ -214,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0169-majority-element) |
 | [0307-range-sum-query-mutable](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0307-range-sum-query-mutable) |
+| [0912-sort-an-array](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0912-sort-an-array) |
 | [3826-minimum-partition-score](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/3826-minimum-partition-score) |
 ## Queue
 |  |
@@ -264,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0217-contains-duplicate) |
+| [0912-sort-an-array](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0912-sort-an-array) |
 ## Counting
 |  |
 | ------- |
@@ -284,4 +288,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0075-sort-colors) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Mirjaj786/LeetCode-Problems/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
